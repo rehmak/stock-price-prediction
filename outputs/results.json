@@ -1,0 +1,114 @@
+{
+  "period": [
+    "2004-08-19",
+    "2008-10-14"
+  ],
+  "train_days": 821,
+  "test_days": 206,
+  "test_start": "2007-12-19",
+  "up_share_test": 0.4223300970873786,
+  "metrics": {
+    "Baseline (always predict majority)": {
+      "accuracy": 0.4223300970873786,
+      "precision": 0.4223300970873786,
+      "recall": 1.0,
+      "f1": 0.5938566552901023
+    },
+    "KNN (k=15)": {
+      "accuracy": 0.5048543689320388,
+      "precision": 0.4336283185840708,
+      "recall": 0.5632183908045977,
+      "f1": 0.49,
+      "confusion_matrix": [
+        [
+          55,
+          64
+        ],
+        [
+          38,
+          49
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.5048543689320388,
+      "precision": 0.44966442953020136,
+      "recall": 0.7701149425287356,
+      "f1": 0.5677966101694916,
+      "confusion_matrix": [
+        [
+          37,
+          82
+        ],
+        [
+          20,
+          67
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.5,
+      "precision": 0.43333333333333335,
+      "recall": 0.5977011494252874,
+      "f1": 0.5024154589371981,
+      "confusion_matrix": [
+        [
+          51,
+          68
+        ],
+        [
+          35,
+          52
+        ]
+      ]
+    }
+  },
+  "strategy_return": {
+    "Buy and hold": -0.4645319397079887,
+    "KNN (k=15)": -0.21102558875781052,
+    "Decision Tree": -0.30981498309136823,
+    "Logistic Regression": -0.29992641956700417
+  },
+  "tree_importance": [
+    [
+      "ret_lag2",
+      0.28085079993107925
+    ],
+    [
+      "ret_lag4",
+      0.23780745195878208
+    ],
+    [
+      "day_range",
+      0.20621442469550638
+    ],
+    [
+      "ret_lag1",
+      0.19188056979448426
+    ],
+    [
+      "volatility10",
+      0.08324675362014809
+    ],
+    [
+      "ret_lag3",
+      0.0
+    ],
+    [
+      "ret_lag5",
+      0.0
+    ],
+    [
+      "ma5_ratio",
+      0.0
+    ],
+    [
+      "ma20_ratio",
+      0.0
+    ],
+    [
+      "volume_change",
+      0.0
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+Data: 1047 trading days, 2004-08-19 to 2008-10-14
+Train: 821 days to 2007-12-18 | Test: 206 days from 2007-12-19
+Share of 'up' days in test set: 42.2%
+
+Model                                     Acc   Prec    Rec     F1
+Baseline (always predict majority)      0.422  0.422  1.000  0.594
+KNN (k=15)                              0.505  0.434  0.563  0.490
+Decision Tree                           0.505  0.450  0.770  0.568
+Logistic Regression                     0.500  0.433  0.598  0.502
+
+Return over the test period if you only hold on predicted 'up' days:
+  Buy and hold           -46.5%
+  KNN (k=15)             -21.1%
+  Decision Tree          -31.0%
+  Logistic Regression    -30.0%
+
+Decision tree: most useful features
+  ret_lag2        0.281
+  ret_lag4        0.238
+  day_range       0.206
+  ret_lag1        0.192
+  volatility10    0.083
+
+Charts saved to outputs/
